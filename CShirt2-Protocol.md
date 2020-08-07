@@ -1,5 +1,3 @@
-# CShirt2 Protocol
-
 + Key Exchange: [CShirt2](https://github.com/geph-official/geph2/wiki/Protocol-spec:-CShirt2)
 
 + Packet Structure:
